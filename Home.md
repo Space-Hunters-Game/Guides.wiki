@@ -1,5 +1,3 @@
-# Home Page
-
 **Welcome to the Space Hunters Reborn Wiki**
 
 Space Hunters Reborn is an action-adventure game where you must explore space, fight against enemies, and discover new worlds. In this wiki, you'll find detailed information about the game, including user guides, tutorials, tips, and tricks.
