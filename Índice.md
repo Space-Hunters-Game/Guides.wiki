@@ -4,7 +4,7 @@ Space Hunters Reborn es un juego de acción-aventura en el que debes explorar el
 
 **Seleccionar Idioma**
 
-* [Inglés](index.md)
+* [Inglés](Space Hunters Reborn.md)
 
 **Índice**
 
